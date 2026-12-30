@@ -4,4 +4,4 @@ Entry for the [make.fun bounty](https://make.fun/bounty/u-hazel-marten-61-8892-f
 
 # Reverse the Lines of a File
 
-Reads the first file in /input and writes reversed lines to /output (x.in -> x.out) for the scoring harness; also supports the brief interface (argv path in, stdout out). Byte-exact Buffer handling (CR preserved, no decoding), backward line-range scan into one preallocated output buffer, single write. Empty input produces empty output; a missing final newline is added.
+Supports both interfaces at once: the brief interface (argv path in, stdout out, written in full even through a pipe) and the scoring harness (every file in /input reversed into /output, x.in -> x.out plus alias spellings). Byte-exact Buffer handling (CR/BOM/NUL preserved, no decoding), backward line-range scan with native lastIndexOf into one preallocated output buffer. Empty input produces empty output; a missing final newline is added.
