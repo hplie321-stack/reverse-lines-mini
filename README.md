@@ -4,4 +4,4 @@ Entry for the [make.fun bounty](https://make.fun/bounty/u-hazel-marten-61-8892-f
 
 # Reverse the Lines of a File
 
-Reads the file named by the first command-line argument and writes its lines to stdout in reverse order. Byte-exact Buffer handling (CR preserved, no decoding), backward line-range scan into one preallocated output buffer, single write. Empty input produces empty output; a missing final newline is added.
+Reads the first file in /input and writes reversed lines to /output (x.in -> x.out) for the scoring harness; also supports the brief interface (argv path in, stdout out). Byte-exact Buffer handling (CR preserved, no decoding), backward line-range scan into one preallocated output buffer, single write. Empty input produces empty output; a missing final newline is added.
